@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository has moved to [EchoZuluPapa/ansible-role-jumpcloud](https://github.com/EchoZuluPapa/ansible-role-jumpcloud).**
+> It is archived here and no longer updated. Use the new repository and its tagged releases
+> (from `v1.3.0`), e.g. in `roles/requirements.yml`:
+> `src: https://github.com/EchoZuluPapa/ansible-role-jumpcloud.git`, `scm: git`, `version: v1.3.0`.
+
 Ansible Role - JumpCloud
 ==========================
 This repo contains the JumpCloud (jumpcloud) Ansible role.
